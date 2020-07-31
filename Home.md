@@ -1,0 +1,1 @@
+The Kopernicus Expansion Wiki is currently under construction. I need to have an aneurysm figuring out what the hell half this mod does, before I can prevent you having an aneurysm doing the same. 
