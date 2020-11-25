@@ -1,1 +1,5 @@
-The Kopernicus Expansion Wiki is currently under construction. I need to have an aneurysm figuring out what the hell half this mod does, before I can prevent you having an aneurysm doing the same. 
+# About
+Kopernicus Expansion is a collection of mods which expands on the features of Kopernicus. It adds several features including extra effects, and pqsmods. This is NOT a user oriented mod, however there are stock configs for the Footprints module. 
+
+## Modules
+* [Footprints](https://github.com/VabienArt/KopernicusExpansion-Continueder/wiki/Footprints)
